@@ -165,9 +165,8 @@ SpriteStudio 上で設定した原点を維持したい場合は、v1.0 をお�
 - v1.0 をインストールしていない場合
  - [こちら](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip)からダウンロードし、[インストール手順](#installation)に従ってインストールしてください。
 
-インストール後に、TexturePacker を起動すると、プロジェクト選択画面に、デフォルトのアイコン[TP]で表示されている項目を選択してください。
+インストール後に、TexturePacker を起動すると、プロジェクト選択画面に、デフォルトのアイコン＜TP＞で表示されている項目を選択してください。
 
-下記のような画面になります。
 ![TexturePacker のプロジェクト選択画面](https://github.com/SpriteStudio/TexturePackerToSS/wiki/images/Open_project_TexturePacker_v3.6.png)
 
 ==============================================================================
