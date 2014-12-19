@@ -32,9 +32,10 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 - 初回リリース
 
 ------------------------------------------------------------------------------
-# ダウンロード手順
+# ダウンロード
 
-このページ右側の [Download ZIP] ボタンを押して .zip ファイルを保存してください。
+- v1.1 https://github.com/SpriteStudio/TexturePackerToSS/archive/1.1.zip
+- v1.0 https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip
 
 ------------------------------------------------------------------------------
 # <a name="installation">インストール手順
@@ -155,7 +156,7 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 
 TexturePacker 3.6.0 では本エクスポータの v1.1 がバンドルされるようになりました。
 
-起動すると、プロジェクト選択画面にSpriteStudioのアイコン![アイコン](images/SS_icon_48x48.png)付きの項目が表示されます。
+起動すると、プロジェクト選択画面にSpriteStudioのアイコン![アイコン](https://github.com/SpriteStudio/TexturePackerToSS/wiki/images/SS_icon_48x48.png)付きの項目が表示されます。
 こちらを選択すると、v1.1 のエクスポータが読み込まれ、TexturePacker 上で指定した Pivot がセルの原点として出力されますが、
 逆に **SpriteStudio 上で設定した原点の位置が失われてしまいます**。
 
@@ -167,7 +168,7 @@ SpriteStudio 上で設定した原点を維持したい場合は、v1.0 をお�
 インストール後に、TexturePacker を起動すると、プロジェクト選択画面に、デフォルトのアイコン[TP]で表示されている項目を選択してください。
 
 下記のような画面になります。
-![TexturePacker のプロジェクト選択画面](images/Open_project_TexturePacker_v3.6.png)
+![TexturePacker のプロジェクト選択画面](https://github.com/SpriteStudio/TexturePackerToSS/wiki/images/Open_project_TexturePacker_v3.6.png)
 
 ==============================================================================
 株式会社ウェブテクノロジ  
