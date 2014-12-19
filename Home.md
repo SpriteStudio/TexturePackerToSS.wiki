@@ -37,7 +37,7 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 このページ右側の [Download ZIP] ボタンを押して .zip ファイルを保存してください。
 
 ------------------------------------------------------------------------------
-# インストール手順
+# <a name="installation">インストール手順
 
 1. ダウンロードした.zipファイルを解凍しておきます。
 
@@ -101,20 +101,20 @@ Texture Packerでアトラスを作成した際に使用した細切れの
   ニューの「既存ファイルの追加」から .ssce ファイルを選択します。
 
 ------------------------------------------------------------------------------
-# ご注意
+# <a name="notice">ご注意
 
 - TextuePacker から出力した .ssce ファイルを正しく読み込むためには
   SpriteStudio 5.1.0 以降のバージョンが必要です。
 
-- セルの原点を維持する方法
+- <a name="how_to_keep_pivot">セルの原点を維持する方法
 
- ●TexturePacker で設定した原点を維持する場合
+ ●<a name="keep_pivot_of_tp">TexturePacker で設定した原点を維持する場合
  
   本エクスポータのバージョンは v1.1 を使用して下さい。
   TexturePacker v3.5.3 以下ではセル単位で異なる原点を指定することができませんので
   ご注意ください。
   
- ●SpriteStudio で設定した原点を維持する場合
+ ●<a name="keep_pivot_of_ss">SpriteStudio で設定した原点を維持する場合
   
   本エクスポータのバージョンは v1.0 を使用してください。
   
@@ -151,7 +151,23 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 - FixedSize, MaxSize を越えてエリア外となる画像ファイルがある状態で Publish さ
   れた ssce は SpriteStudio に読み込めません。
 
+## <a name="notice_on_TP3_6"> TexturePacker 3.6.0 を使う場合の注意点
 
+TexturePacker 3.6.0 では本エクスポータの v1.1 がバンドルされるようになりました。
+
+起動すると、プロジェクト選択画面にSpriteStudioのアイコン![アイコン](images/SS_icon_48x48.png)付きの項目が表示されます。
+こちらを選択すると、v1.1 のエクスポータが読み込まれ、TexturePacker 上で指定した Pivot がセルの原点として出力されますが、
+逆に **SpriteStudio 上で設定した原点の位置が失われてしまいます**。
+
+SpriteStudio 上で設定した原点を維持したい場合は、v1.0 をお使いの上、[こちら](#keep_pivot_of_ss)を参考にして運用してください。
+
+- v1.0 をインストールしていない場合
+ - [こちら](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip)からダウンロードし、[インストール手順](#installation)に従ってインストールしてください。
+
+インストール後に、TexturePacker を起動すると、プロジェクト選択画面に、デフォルトのアイコン[TP]で表示されている項目を選択してください。
+
+下記のような画面になります。
+![TexturePacker のプロジェクト選択画面](images/Open_project_TexturePacker_v3.6.png)
 
 ==============================================================================
 株式会社ウェブテクノロジ  
