@@ -62,6 +62,9 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 
   例えば、任意の場所に"TexturePackerPlugins"(例)という名前のフォルダを作成し、このフォルダを指定します。
 
+  **※ここでTexturePacker のインストール先を指定してはいけません！**  
+    例) Windows の場合 `C:\Program Files\CodeAndWeb\TexturePacker\bin\exporters`
+
 1. エクスポータフォルダの中に先ほど解凍してできたSpriteStudioフォルダを移動します。
 
   例としてWindows版でダウンロード先にエクスポータフォルダを作成した場合、下記のようになります。
