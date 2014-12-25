@@ -37,9 +37,9 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 ------------------------------------------------------------------------------
 # ダウンロード
 
-- v1.1   https://github.com/SpriteStudio/TexturePackerToSS/archive/1.1.zip
-- v1.0.1 https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.1.zip
-- v1.0   https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip
+- [v1.1](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.1.zip)
+- [v1.0.1](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.1.zip)
+- [v1.0](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip)
 
 ------------------------------------------------------------------------------
 # <a name="installation">インストール手順
