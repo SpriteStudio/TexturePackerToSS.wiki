@@ -22,7 +22,7 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 ------------------------------------------------------------------------------
 # 更新履歴
 
-1.0 (2014/12/25)
+1.0.1 (2014/12/25)
 - v1.0 のプロジェクト選択画面に表示される名前を SpriteStudio (No Pivot) に変更しました。
 
 1.1 (2014/12/16)
@@ -37,8 +37,9 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 ------------------------------------------------------------------------------
 # ダウンロード
 
-- v1.1 https://github.com/SpriteStudio/TexturePackerToSS/archive/1.1.zip
-- v1.0 https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip
+- v1.1   https://github.com/SpriteStudio/TexturePackerToSS/archive/1.1.zip
+- v1.0.1 https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.1.zip
+- v1.0   https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip
 
 ------------------------------------------------------------------------------
 # <a name="installation">インストール手順
@@ -161,7 +162,7 @@ TexturePacker 3.6.0 では本エクスポータの v1.1 がバンドルされる
 
 既に v1.0 をお使いの場合、TexturePacker 起動時のプロジェクト選択画面に "SpriteStudio" が２つ並び、どちらがバンドルされたものか分からなくなってしまいます。
 
-このため、判別が付くよう改修したv1.0を[こちら](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip)からダウンロードし、[インストール手順](#installation)に従って上書きインストールしてください。
+このため、判別が付くよう改修したv1.0.1を[こちら](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.1.zip)からダウンロードし、[インストール手順](#installation)に従って上書きインストールしてください。
 
 インストール後、TexturePacker を起動すると、プロジェクト選択画面に"SpriteStudio"と"SpriteStudio (No Pivot)"という２つの項目が表示されます。
 
