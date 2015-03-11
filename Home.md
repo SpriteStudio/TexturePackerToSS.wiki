@@ -1,6 +1,6 @@
 ==============================================================================
 
-# TexturePacker To SS 1.0.1
+# TexturePacker To SS v1.0.1
   
 # TexturePacker Exporter Plugin for OPTPiX SpriteStudio 5
 
