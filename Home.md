@@ -176,10 +176,12 @@ TexturePacker 3.6.0 では本エクスポータの v1.1 がバンドルされる
 ![TexturePacker のプロジェクト選択画面](https://github.com/SpriteStudio/TexturePackerToSS/wiki/images/Open_project_TexturePacker_v3.6.png)
 
 ==============================================================================
+
 株式会社ウェブテクノロジ  
 http://www.webtech.co.jp/  
 Copyright(C) Web Technology Corp.  
+
 ==============================================================================
 
-* OPTPiX SpriteStudio, Web Technologyは、株式会社ウェブテクノロジの登録商標です。
+* SpriteStudio, Web Technologyは、株式会社ウェブテクノロジの登録商標です。
 * その他の商品名は各社の登録商標または商標です。
