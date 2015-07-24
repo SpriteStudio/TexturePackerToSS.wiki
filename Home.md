@@ -175,6 +175,55 @@ TexturePacker 3.6.0 では本エクスポータの v1.1 がバンドルされる
 
 ![TexturePacker のプロジェクト選択画面](https://github.com/SpriteStudio/TexturePackerToSS/wiki/images/Open_project_TexturePacker_v3.6.png)
 
+## <a name="inquiry">お問い合わせ
+
+### <a href="https://github.com/SpriteStudio/FlashToSS/issues?labels=question" target="_blank">FAQ</a>
+
+### <a name="report_issue_bug">不具合を報告する
+1. <a href="https://github.com/SpriteStudio/FlashToSS/issues?labels=bug&state=open" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
+
+1. 同じ内容の報告があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の報告がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入します。
+  - 同じ欄に、ご利用の SS5Player のバージョンを記載
+  - 同じ欄に、ご利用の Unity のバージョンを記載
+ - [Submit new issue] を押して完了です。
+
+1. 再現データの添付が必要な場合
+ - メール添付にて送付してください。
+ - 宛て先はウェブテクノロジの専用アドレス `github-spritestudio@webtech.co.jp` になります。
+ - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[FlashToSS]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
+ - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
+ - **※重要なデータを含んでいる場合は、添付ファイルを暗号化し、パスワードは別途お知らせください。**
+
+### <a name="report_issue_question">質問を投稿する
+1. <a href="https://github.com/SpriteStudio/FlashToSS/issues?labels=question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
+
+1. 同じ内容の質問があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の質問がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
+### <a name="report_issue_request">要望を投稿する
+1. <a href="https://github.com/SpriteStudio/FlashToSS/issues?labels=request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+
+1. 同じ内容の要望があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の要望がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
 ==============================================================================
 
 株式会社ウェブテクノロジ  
