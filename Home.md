@@ -177,7 +177,7 @@ TexturePacker 3.6.0 では本エクスポータの v1.1 がバンドルされる
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudio/FlashToSS/issues?labels=question" target="_blank">FAQ</a>
+### <a href="https://github.com/SpriteStudio/FlashToSS/issues?labels=question" target="_blank">投稿する前にこちらのFAQをご確認ください。</a>
 - (重要)投稿した内容について  
 投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
