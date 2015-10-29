@@ -175,7 +175,7 @@ TexturePacker 3.6.0 では本エクスポータの v1.1 がバンドルされる
 
 ![TexturePacker のプロジェクト選択画面](https://github.com/SpriteStudio/TexturePackerToSS/wiki/images/Open_project_TexturePacker_v3.6.png)
 
-## <a name="inquiry">お問い合わせ
+## <a name="inquiryy">お問い合わせ
 
 ### <a href="https://github.com/SpriteStudio/TexturePackerToSS/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
 <a href="https://github.com/SpriteStudio/TexturePackerToSS/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
