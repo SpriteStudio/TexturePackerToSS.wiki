@@ -22,21 +22,12 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 ------------------------------------------------------------------------------
 # 更新履歴
 
-1.0.1 (2014/12/25)
-- v1.0 のプロジェクト選択画面に表示される名前を SpriteStudio (No Pivot) に変更しました。
-
-1.1 (2014/12/16)
-- Pivot の出力に対応しました。
-  ※TexturePacker 3.4.0 以降が必要です。
-  ※SpriteStudio上で原点を指定している方はPublish時に原点情報が上書きされるため
-    v1.0 を使用してください。
-
-1.0 (2013/9/26)
-- 初回リリース
+[こちら](https://github.com/SpriteStudio/TexturePackerToSS/releases)をご覧ください。
 
 ------------------------------------------------------------------------------
 # ダウンロード
 
+- [v1.2](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.2.zip)
 - [v1.1](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.1.zip)
 - [v1.0.1](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.1.zip)
 - [v1.0](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip)
