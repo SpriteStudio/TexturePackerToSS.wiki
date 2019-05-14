@@ -1,23 +1,14 @@
-==============================================================================
-
-# TexturePacker To SS v1.0.1
+# TexturePacker To SS
   
- TexturePacker Exporter Plugin for OPTPiX SpriteStudio 5
+ TexturePacker Exporter Plugin for OPTPiX SpriteStudio
 
   Copyright(C) Web Technology Corp.
-
-==============================================================================
 
 ------------------------------------------------------------------------------
 # はじめに
 
-本プラグインは、TexturePacker で作成したテクスチャアトラスをOPTPiX SpriteStudio 5 の
-ssce 形式に変換するTexturePacker用のエクスポータです。
-
-Texture Packerでアトラスを作成した際に使用した細切れの
-イメージをSpriteStudioのセルとして使用できます。
-
-このプラグインはTexture Packerにインストールしてご使用いただけます。
+本プラグインは、TexturePacker で作成したテクスチャアトラスをOPTPiX SpriteStudio の ssce 形式に変換するTexturePacker用のエクスポータです。  
+TexturePacker でアトラスを作成した際に使用した細切れのイメージをSpriteStudioのセルとして使用できます。
 
 ------------------------------------------------------------------------------
 # 更新履歴
@@ -27,7 +18,10 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 ------------------------------------------------------------------------------
 # ダウンロード
 
+### 最新版
 - [v1.2](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.2.zip)
+
+### 過去のバージョン
 - [v1.1](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.1.zip)
 - [v1.0.1](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.1.zip)
 - [v1.0](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip)
@@ -36,96 +30,85 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 # <a name="installation">インストール手順
 
 1. ダウンロードした.zipファイルを解凍しておきます。
+2. TexturePackerを起動します。
+3. TexturePackerのメニュー内の「Preferences」を選びます。  
+   (Windows版ではFile、macOS版ではTexturePackerメニュー内に入っています。）
+4. エクスポータのフォルダを設定します。  
+   - [Settings]タブに移動します。
+   - [Custom data Exporters] の Exporter Directory テキストボックスを確認します。
+   - 空の場合は、新規にフォルダを作成します。
+   - 例えば、任意の場所に"TexturePackerPlugins"(例)という名前のフォルダを作成し、このフォルダを指定します。
+   - **※ここでTexturePacker のインストール先を指定してはいけません！**  
+     - 例) Windows の場合 `C:\Program Files\CodeAndWeb\TexturePacker\bin\exporters`
+5. エクスポータフォルダの中に先ほど解凍してできたSpriteStudioフォルダを移動します。
+   - 例としてWindows版でダウンロード先にエクスポータフォルダを作成した場合、下記のようになります。
+   - `C:\Users\ユーザー名\Downloads\TexturePackerPlugins\SpriteStudio`
+   - このフォルダ内に下記ファイル群が存在することになります。
+     - exporter.xml  
+     - template.xml
+     - grantlee/0.2/TransformCoords.qs
+6. TexturePackerを再起動します。
 
-1. Texture Packerを起動します。
-
-1. Texture Packerのメニュー内の「Preferences」を選びます。  
-
-  (Windows版ではFile、MacではTexturePackerメニュー内に入っています。）
-
-1. エクスポータのフォルダを設定します。  
-
-  [Settings]タブに移動します。
-  
-  [Custom data Exporters] の Exporter Directory テキストボックスを確認します。
-
-  空の場合は、新規にフォルダを作成します。
-
-  例えば、任意の場所に"TexturePackerPlugins"(例)という名前のフォルダを作成し、このフォルダを指定します。
-
-  **※ここでTexturePacker のインストール先を指定してはいけません！**  
-    例) Windows の場合 `C:\Program Files\CodeAndWeb\TexturePacker\bin\exporters`
-
-1. エクスポータフォルダの中に先ほど解凍してできたSpriteStudioフォルダを移動します。
-
-  例としてWindows版でダウンロード先にエクスポータフォルダを作成した場合、下記のようになります。
-  
-  `C:\Users\ユーザー名\Downloads\TexturePackerPlugins\SpriteStudio`
-  
-  このフォルダ内に下記２ファイルが存在することになります。
-    - exporter.xml  
-    - template.xml
-
-1. Texture Packerを再起動します。
-
-以上で Output - Data Formatへ「SpriteStudio」形式の名前が表示されます。
+以上で Settings の Data Format に「SpriteStudio」形式の名前が表示されます。
 
 表示されない場合は、エクスポータフォルダが直接 SpriteStudio フォルダを指していないかご確認ください。
-この場合は、１つ上のフォルダを指すよう変更してTexture Packer を再起動してください。
+この場合は、１つ上のフォルダを指すよう変更してTexturePacker を再起動してください。
 
 ------------------------------------------------------------------------------
 # <a name="usage">SpriteStudio へ取り込むための手順
 
-1. まずパッキング対象となるイメージをTexturePackerへ登録し、各種設定を任意の値に
-  変更します。
-
-2. 一通りの設定が完了したら、Output ペインに移ります。
-
-3. Data Format で SpriteStudio を選択します。
-
-4. Data file name で出力するセルマップファイル(.ssce) の保存先とファイル名を指定
-  します。
-
+1. パッキングしたい画像ファイルを TexturePacker に追加します。
+2. Settings パネルで各種設定を任意に変更します。
+3. 一通りの設定が完了したら、Data ペインにある Data Format で SpriteStudio を選択します。※本リポジトリにあるバージョンをカスタムインストールした場合は、`SpriteStudio (External)` を選択します。
+4. Data file name で出力するセルマップファイル(.ssce) の保存先とファイル名を指定します。
 5. Texture file で出力する画像ファイルの保存先とファイル名を指定します。
 
-  【ご注意！】
-  セルマップ、出力画像ファイルの保存先フォルダは、利用するSpriteStudioプロジェ
-  クトフォルダ以下を指定するようにして下さい。
+   【ご注意！】
+   セルマップ、出力画像ファイルの保存先フォルダは、利用するSpriteStudioプロジェ
+   クトフォルダ以下を指定するようにして下さい。
 
 6. Publish し、エラーが出ず完了したことを確認します。
-
 7. SpriteStudio を起動し、追加先のプロジェクトを開いた状態にしておきます。
-
-8. 出力された .ssce ファイルを SpriteStudio へドロップするか、「プロジェクト」メ
-  ニューの「既存ファイルの追加」から .ssce ファイルを選択します。
+8. 出力された .ssce ファイルを SpriteStudio へドロップするか、「プロジェクト」メニューの「既存ファイルの追加」から .ssce ファイルを選択します。
 
 ------------------------------------------------------------------------------
 # <a name="notice">ご注意
 
-- TextuePacker から出力した .ssce ファイルを正しく読み込むためには
-  SpriteStudio 5.1.0 以降のバージョンが必要です。
+TextuePacker から出力した .ssce ファイルを正しく読み込むためには SpriteStudio 5.1.0 以降のバージョンが必要です。
 
-- <a name="how_to_keep_pivot">セルの原点を維持する方法
+## <a name="how_to_keep_pivot">セルの原点を維持する方法
 
- ●<a name="keep_pivot_of_tp">TexturePacker で設定した原点を維持する場合
- 
-  本エクスポータのバージョンは v1.1 を使用して下さい。
-  TexturePacker v3.5.3 以下ではセル単位で異なる原点を指定することができませんので
-  ご注意ください。
-  
- ●<a name="keep_pivot_of_ss">SpriteStudio で設定した原点を維持する場合
-  
-  本エクスポータのバージョンは v1.0 を使用してください。
-  
-  TexturePacker 自体には原点の情報が含まれないため、
-  1. TexturePacker で Publish
-  2. SpriteStudio で原点設定
-  3. TexturePacker で再度 Publish
-  
-  すると、原点の設定が失われてしまいます。
+### <a name="keep_pivot_of_tp">TexturePacker で設定した原点を維持する場合
 
-  これを回避するには、SpriteStudio を起動したままの状態で、TexturePacker でPublish し、セルマップファイルを上書きするようにします。
-  次に SpriteStudio に切り替えて該当のセルマップファイルを選択し、右メニューから「リロード」を選択します。
+特別な事情が無い場合、v1.2 以降のバージョンをお使いください。  
+以下、バージョン別に説明します。
+
+1. v1.2以降：Settings の Data ペインにある `Write pivots` にチェックを入れておきます。
+2. v1.1：常に原点が出力されます。
+3. v1.0以下：原点は出力されません。
+
+※ご注意
+- TexturePacker v3.5.3 以下では画像単位で異なる原点を指定することができません。
+  
+### <a name="keep_pivot_of_ss">SpriteStudio で設定した原点を維持する場合
+
+特別な事情が無い場合、v1.2 以降のバージョンをお使いください。  
+以下、バージョン別に説明します。
+
+1. v1.2以降：Settings の Data ペインにある `Write pivots` のチェックを外しておきます。
+2. v1.1：常に原点が出力される仕様のため使用できません。
+3. v1.0以下：原点は出力されないため、特に設定などは必要ありません。
+
+#### TexturePacker ～ SpriteStudio の操作手順
+
+1. TexturePacker で Publish
+2. SpriteStudio で原点設定
+3. TexturePacker で再度 Publish
+  
+という手順を行うと、SpriteStudio で設定した原点が失われてしまいます。
+
+これを回避するには、SpriteStudio を起動したままの状態で、TexturePacker でPublish し、セルマップファイルを上書きするようにします。
+次に SpriteStudio に切り替えて該当のセルマップファイルを選択し、右メニューから「リロード」を選択します。
 
 - 一度 SpriteStudio に読み込んで、参照セルキーを追加した後に、該当するセルの元
   画像のファイル名を変更し、再度 TexturePacker から Publish すると変更前の名前
@@ -150,7 +133,9 @@ Texture Packerでアトラスを作成した際に使用した細切れの
 - FixedSize, MaxSize を越えてエリア外となる画像ファイルがある状態で Publish さ
   れた ssce は SpriteStudio に読み込めません。
 
-## <a name="notice_on_TP3_6"> TexturePacker 3.6.0 を使う場合の注意点
+## <a name="notice_on_TP3_6"> TexturePacker 3.6.0 以降を使う場合の注意点
+
+### ※この項目は v1.1 以前をお使いの方を対象にしています。
 
 TexturePacker 3.6.0 では本エクスポータの v1.1 がバンドルされるようになりました。
 
@@ -194,13 +179,13 @@ Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
 
-==============================================================================
+------------------------------------
 
 株式会社ウェブテクノロジ  
 http://www.webtech.co.jp/  
 Copyright(C) Web Technology Corp.  
 
-==============================================================================
+------------------------------------
 
 * SpriteStudio, Web Technologyは、株式会社ウェブテクノロジの登録商標です。
 * その他の商品名は各社の登録商標または商標です。
