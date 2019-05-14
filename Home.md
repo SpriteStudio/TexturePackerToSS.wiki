@@ -74,7 +74,10 @@ TexturePacker でアトラスを作成した際に使用した細切れのイメ
 ------------------------------------------------------------------------------
 # <a name="notice">ご注意
 
-TextuePacker から出力した .ssce ファイルを正しく読み込むためには SpriteStudio 5.1.0 以降のバージョンが必要です。
+- 特別な事情が無い場合、v1.2 以降のバージョンをお使いください。  
+- TexturePacker は v4.1.0 以降をご利用ください。
+- TextuePacker から出力した .ssce ファイルを正しく読み込むためには SpriteStudio 5.1.0 以降のバージョンが必要です。
+- Trim Mode に `Trim`, `Crop, flush postion`, `Crop, keep position` いずれを選んだ場合でも同じセルが作られ、 SpriteStudio および、SSPlayer の表示に違いはありません。
 
 ## <a name="how_to_keep_pivot">セルの原点を維持する方法
 
