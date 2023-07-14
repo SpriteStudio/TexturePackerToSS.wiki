@@ -29,7 +29,7 @@ TexturePacker でアトラスを作成した際に使用した細切れのイメ
 ------------------------------------------------------------------------------
 # <a name="installation">インストール手順
 
-1. ダウンロードした.zipファイルを解凍しておきます。
+1. ダウンロードした.zipファイルを展開しておきます。
 2. TexturePackerを起動します。
 3. TexturePackerのメニュー内の「Preferences」を選びます。  
    (Windows版ではFile、macOS版ではTexturePackerメニュー内に入っています。）
@@ -40,7 +40,7 @@ TexturePacker でアトラスを作成した際に使用した細切れのイメ
    - 例えば、任意の場所に"TexturePackerPlugins"(例)という名前のフォルダを作成し、このフォルダを指定します。
    - **※ここでTexturePacker のインストール先を指定してはいけません！**  
      - 例) Windows の場合 `C:\Program Files\CodeAndWeb\TexturePacker\bin\exporters`
-5. エクスポータフォルダの中に先ほど解凍してできたSpriteStudioフォルダを移動します。
+5. エクスポータフォルダの中に先ほど展開した作成されたSpriteStudioフォルダを移動します。
    - 例としてWindows版でダウンロード先にエクスポータフォルダを作成した場合、下記のようになります。
    - `C:\Users\ユーザー名\Downloads\TexturePackerPlugins\SpriteStudio`
    - このフォルダ内に下記ファイル群が存在することになります。
@@ -51,7 +51,7 @@ TexturePacker でアトラスを作成した際に使用した細切れのイメ
 
 以上で Settings の Data Format に「SpriteStudio」形式の名前が表示されます。
 
-表示されない場合は、エクスポータフォルダが直接 SpriteStudio フォルダを指していないかご確認ください。
+表示されない場合は、エクスポータフォルダが直接 SpriteStudio フォルダを指していないかご確認ください。  
 この場合は、１つ上のフォルダを指すよう変更してTexturePacker を再起動してください。
 
 ------------------------------------------------------------------------------
@@ -61,12 +61,8 @@ TexturePacker でアトラスを作成した際に使用した細切れのイメ
 2. Settings パネルで各種設定を任意に変更します。
 3. 一通りの設定が完了したら、Data ペインにある Data Format で SpriteStudio を選択します。※本リポジトリにあるバージョンをカスタムインストールした場合は、`SpriteStudio (External)` を選択します。
 4. Data file name で出力するセルマップファイル(.ssce) の保存先とファイル名を指定します。
-5. Texture file で出力する画像ファイルの保存先とファイル名を指定します。
-
-   【ご注意！】
-   セルマップ、出力画像ファイルの保存先フォルダは、利用するSpriteStudioプロジェ
-   クトフォルダ以下を指定するようにして下さい。
-
+5. Texture file で出力する画像ファイルの保存先とファイル名を指定します。  
+  【ご注意！】セルマップ、出力画像ファイルの保存先フォルダは、利用するSpriteStudioプロジェクトフォルダ以下を指定するようにして下さい。
 6. Publish し、エラーが出ず完了したことを確認します。
 7. SpriteStudio を起動し、追加先のプロジェクトを開いた状態にしておきます。
 8. 出力された .ssce ファイルを SpriteStudio へドロップするか、「プロジェクト」メニューの「既存ファイルの追加」から .ssce ファイルを選択します。
@@ -113,26 +109,18 @@ TexturePacker でアトラスを作成した際に使用した細切れのイメ
 これを回避するには、SpriteStudio を起動したままの状態で、TexturePacker でPublish し、セルマップファイルを上書きするようにします。
 次に SpriteStudio に切り替えて該当のセルマップファイルを選択し、右メニューから「リロード」を選択します。
 
-- 一度 SpriteStudio に読み込んで、参照セルキーを追加した後に、該当するセルの元
-  画像のファイル名を変更し、再度 TexturePacker から Publish すると変更前の名前
-  を持つセルが見つからず、アニメーションが参照するセルが無効状態になります。
-  
-  こうなった場合、該当のセルを指定し直す必要がありますのでご注意下さい。
-  パーツの画像ファイル名はなるべく事前に確定しておく事をお勧めします。
-
-- Windows 版 の TexturePacker で出力する場合、全角文字は使えません。
-  
+- 一度 SpriteStudio に読み込んで、参照セルキーを追加した後に、該当するセルの元  
+  画像のファイル名を変更し、再度 TexturePacker から Publish すると変更前の名前  
+  を持つセルが見つからず、アニメーションが参照するセルが無効状態になります。  
+  こうなった場合、該当のセルを指定し直す必要がありますのでご注意下さい。  
+  パーツの画像ファイル名はなるべく事前に確定しておく事をお勧めします。  
+- Windows 版 の TexturePacker で出力する場合、全角文字は使えません。  
   xml ファイルが shift-jis フォーマットになるため、Mac 版SpriteStudio と互換性
-  が保てない事が理由です。
-  
-  ※出力された .ssce ファイルのヘッダにある encoding="utf-8" を
-    encoding="shift-jis" に書き換えた上で Windows 版 SpriteStudio に読み込んで
-    上書き保存すると utf-8 に変換され、Mac 版SpriteStudioでも読み込めるようにな
-    ります。
-  
-  ※Mac 版 TexturePacker で保存した場合、UTF-8 になるため、SpriteStudio に問題
-    なく読み込めます。
-
+  が保てない事が理由です。  
+  ※出力された .ssce ファイルのヘッダにある encoding="utf-8" をencoding="shift-jis" に  
+    書き換えた上で Windows 版 SpriteStudio に読み込んで上書き保存すると utf-8 に変換され、  
+    Mac 版SpriteStudioでも読み込めるようになります。  
+  ※Mac 版 TexturePacker で保存した場合、UTF-8 になるため、SpriteStudio に問題なく読み込めます。
 - FixedSize, MaxSize を越えてエリア外となる画像ファイルがある状態で Publish さ
   れた ssce は SpriteStudio に読み込めません。
 
@@ -178,9 +166,9 @@ Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し
 
 - 再現データの添付が必要な場合  
   - ウェブテクノロジの専用メールアドレス `github-spritestudio@webtech.co.jp` に添付して送付してください。  
- - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[TexturePackerToSS]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
- - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
- - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
+  - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[TexturePackerToSS]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
+  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
+  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
 
 ------------------------------------
 
