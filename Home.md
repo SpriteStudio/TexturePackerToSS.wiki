@@ -19,9 +19,10 @@ TexturePacker でアトラスを作成した際に使用した細切れのイメ
 # ダウンロード
 
 ### 最新版
-- [v1.2](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.2.zip)
+- [v1.3](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.3.zip)
 
 ### 過去のバージョン
+- [v1.2](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.2.zip)
 - [v1.1](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.1.zip)
 - [v1.0.1](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.1.zip)
 - [v1.0](https://github.com/SpriteStudio/TexturePackerToSS/archive/1.0.zip)
